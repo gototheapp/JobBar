@@ -1,0 +1,25 @@
+[
+  {
+    "Author": "marco",
+    "Name": "JobBar",
+    "InternalName": "JobBar",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "Mostra le icone di tutti i job sbloccati con il livello. Clic su un'icona = equipaggia il gearset di quel job. I job senza gearset sono grigi. Comando /jobbar.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "utility"
+    ],
+    "DalamudApiLevel": 15,
+    "Punchline": "Barra per cambiare job con un clic.",
+    "RepoUrl": "https://github.com/gototheapp/JobBar",
+    "IconUrl": "https://raw.githubusercontent.com/gototheapp/JobBar/main/images/icon.png",
+    "TestingAssemblyVersion": "1.0.0.0",
+    "DownloadLinkInstall": "https://github.com/gototheapp/JobBar/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/gototheapp/JobBar/releases/latest/download/latest.zip",
+    "DownloadLinkTesting": "https://github.com/gototheapp/JobBar/releases/latest/download/latest.zip",
+    "LastUpdate": 1796681710,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "AcceptsFeedback": false
+  }
+]

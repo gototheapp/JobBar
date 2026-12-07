@@ -1,0 +1,5 @@
+bin/
+obj/
+*.bak*
+*.user
+.vs/

@@ -1,0 +1,12 @@
+{
+  "Author": "marco",
+  "Name": "JobBar",
+  "Punchline": "Barra per cambiare job con un clic.",
+  "Description": "Mostra le icone di tutti i job sbloccati con il livello. Clic su un'icona = equipaggia il gearset di quel job. I job senza gearset sono grigi. Comando /jobbar.",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "utility"
+  ],
+  "RepoUrl": "https://github.com/gototheapp/JobBar",
+  "IconUrl": "https://raw.githubusercontent.com/gototheapp/JobBar/main/images/icon.png"
+}
